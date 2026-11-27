@@ -1,0 +1,1080 @@
+{
+ "categories": [
+  {
+   "slug": "perfumes-disenador",
+   "name": "Perfumes de Diseñador",
+   "type": "perfume",
+   "origin": "disenador",
+   "tagline": "Frascos originales de las grandes casas",
+   "description": "Fragancias originales y selladas de Dior, Chanel, Carolina Herrera, YSL y más."
+  },
+  {
+   "slug": "perfumes-arabes",
+   "name": "Perfumes Árabes",
+   "type": "perfume",
+   "origin": "arabe",
+   "tagline": "Intensos, dulces y de gran duración",
+   "description": "Lo mejor de Lattafa, Armaf, Afnan, Rasasi y Al Haramain en frasco completo."
+  },
+  {
+   "slug": "decants-arabes",
+   "name": "Decants Árabes",
+   "type": "decant",
+   "origin": "arabe",
+   "tagline": "Prueba antes de comprar el frasco",
+   "description": "Decants de 3, 5 y 10 ml preparados a mano del frasco original."
+  },
+  {
+   "slug": "decants-disenador",
+   "name": "Decants Diseñador",
+   "type": "decant",
+   "origin": "disenador",
+   "tagline": "Tu fragancia de lujo en tamaño viaje",
+   "description": "Decants de 3, 5 y 10 ml de perfumes de diseñador 100% originales."
+  }
+ ],
+ "products": [
+  {
+   "slug": "dior-sauvage-edt",
+   "name": "Sauvage EDT",
+   "brand": "Dior",
+   "category": "perfumes-disenador",
+   "gender": "hombre",
+   "family": "Aromático fresco",
+   "notes": "Bergamota · Pimienta · Ambroxan",
+   "color": "#2b3f63",
+   "description": "Sauvage EDT de Dior. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 520,
+     "sale_price": 469,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "chanel-bleu-de-chanel-edp",
+   "name": "Bleu de Chanel EDP",
+   "brand": "Chanel",
+   "category": "perfumes-disenador",
+   "gender": "hombre",
+   "family": "Amaderado aromático",
+   "notes": "Pomelo · Incienso · Sándalo",
+   "color": "#1d2436",
+   "description": "Bleu de Chanel EDP de Chanel. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 610,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "carolina-herrera-212-vip-black",
+   "name": "212 VIP Black",
+   "brand": "Carolina Herrera",
+   "category": "perfumes-disenador",
+   "gender": "hombre",
+   "family": "Fougère dulce",
+   "notes": "Absenta · Lavanda · Vainilla negra",
+   "color": "#151515",
+   "description": "212 VIP Black de Carolina Herrera. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": false,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 395,
+     "sale_price": 349,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "paco-rabanne-1-million-edt",
+   "name": "1 Million EDT",
+   "brand": "Paco Rabanne",
+   "category": "perfumes-disenador",
+   "gender": "hombre",
+   "family": "Especiado cuero",
+   "notes": "Mandarina · Canela · Cuero",
+   "color": "#b8862f",
+   "description": "1 Million EDT de Paco Rabanne. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": true,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 420,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "jean-paul-gaultier-le-male-elixir",
+   "name": "Le Male Elixir",
+   "brand": "Jean Paul Gaultier",
+   "category": "perfumes-disenador",
+   "gender": "hombre",
+   "family": "Ámbar fougère",
+   "notes": "Lavanda · Miel · Haba tonka",
+   "color": "#a5711f",
+   "description": "Le Male Elixir de Jean Paul Gaultier. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": false,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 480,
+     "sale_price": 435,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "emporio-armani-stronger-with-you-intensely",
+   "name": "Stronger With You Intensely",
+   "brand": "Emporio Armani",
+   "category": "perfumes-disenador",
+   "gender": "hombre",
+   "family": "Ámbar especiado",
+   "notes": "Pimienta rosa · Toffee · Vainilla",
+   "color": "#5a1f1b",
+   "description": "Stronger With You Intensely de Emporio Armani. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": false,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 410,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "yves-saint-laurent-libre-edp",
+   "name": "Libre EDP",
+   "brand": "Yves Saint Laurent",
+   "category": "perfumes-disenador",
+   "gender": "mujer",
+   "family": "Floral lavanda",
+   "notes": "Mandarina · Lavanda · Vainilla",
+   "color": "#c9a24a",
+   "description": "Libre EDP de Yves Saint Laurent. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 560,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "lancome-la-vie-est-belle-edp",
+   "name": "La Vie Est Belle EDP",
+   "brand": "Lancôme",
+   "category": "perfumes-disenador",
+   "gender": "mujer",
+   "family": "Floral gourmand",
+   "notes": "Pera · Iris · Praliné",
+   "color": "#d8a0a8",
+   "description": "La Vie Est Belle EDP de Lancôme. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": true,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 495,
+     "sale_price": 445,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "valentino-born-in-roma-donna",
+   "name": "Born in Roma Donna",
+   "brand": "Valentino",
+   "category": "perfumes-disenador",
+   "gender": "mujer",
+   "family": "Floral amaderado",
+   "notes": "Grosella · Jazmín · Vainilla Bourbon",
+   "color": "#c46a7a",
+   "description": "Born in Roma Donna de Valentino. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": false,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 530,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "carolina-herrera-good-girl-edp",
+   "name": "Good Girl EDP",
+   "brand": "Carolina Herrera",
+   "category": "perfumes-disenador",
+   "gender": "mujer",
+   "family": "Floral oriental",
+   "notes": "Almendra · Tuberosa · Cacao",
+   "color": "#20203a",
+   "description": "Good Girl EDP de Carolina Herrera. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": false,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 505,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "lattafa-khamrah",
+   "name": "Khamrah",
+   "brand": "Lattafa",
+   "category": "perfumes-arabes",
+   "gender": "unisex",
+   "family": "Oriental especiado",
+   "notes": "Canela · Dátiles · Praliné",
+   "color": "#8a3b1e",
+   "description": "Khamrah de Lattafa. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 175,
+     "sale_price": 149,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "lattafa-asad",
+   "name": "Asad",
+   "brand": "Lattafa",
+   "category": "perfumes-arabes",
+   "gender": "hombre",
+   "family": "Ámbar especiado",
+   "notes": "Pimienta negra · Tabaco · Vainilla",
+   "color": "#2a2a2a",
+   "description": "Asad de Lattafa. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 145,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "lattafa-yara",
+   "name": "Yara",
+   "brand": "Lattafa",
+   "category": "perfumes-arabes",
+   "gender": "mujer",
+   "family": "Gourmand frutal",
+   "notes": "Orquídea · Fruta tropical · Vainilla",
+   "color": "#e3a6b8",
+   "description": "Yara de Lattafa. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": true,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 139,
+     "sale_price": 119,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "armaf-club-de-nuit-intense-man",
+   "name": "Club de Nuit Intense Man",
+   "brand": "Armaf",
+   "category": "perfumes-arabes",
+   "gender": "hombre",
+   "family": "Chipre frutal",
+   "notes": "Piña · Abedul · Almizcle",
+   "color": "#111111",
+   "description": "Club de Nuit Intense Man de Armaf. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 189,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "afnan-9pm",
+   "name": "9PM",
+   "brand": "Afnan",
+   "category": "perfumes-arabes",
+   "gender": "hombre",
+   "family": "Ámbar dulce",
+   "notes": "Manzana · Lavanda · Vainilla",
+   "color": "#3b2a5c",
+   "description": "9PM de Afnan. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": false,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 155,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "rasasi-hawas-for-him",
+   "name": "Hawas for Him",
+   "brand": "Rasasi",
+   "category": "perfumes-arabes",
+   "gender": "hombre",
+   "family": "Acuático frutal",
+   "notes": "Manzana · Ciruela · Ámbar gris",
+   "color": "#2f6f8f",
+   "description": "Hawas for Him de Rasasi. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": false,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 199,
+     "sale_price": 179,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "lattafa-badee-al-oud-sublime",
+   "name": "Badee Al Oud Sublime",
+   "brand": "Lattafa",
+   "category": "perfumes-arabes",
+   "gender": "unisex",
+   "family": "Frutal oud",
+   "notes": "Lichi · Rosa · Oud",
+   "color": "#7c1d2e",
+   "description": "Badee Al Oud Sublime de Lattafa. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": false,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 160,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "al-haramain-amber-oud-gold-edition",
+   "name": "Amber Oud Gold Edition",
+   "brand": "Al Haramain",
+   "category": "perfumes-arabes",
+   "gender": "unisex",
+   "family": "Ámbar dulce",
+   "notes": "Bergamota · Melón · Ámbar",
+   "color": "#c79a3b",
+   "description": "Amber Oud Gold Edition de Al Haramain. Frasco original de 100 ml, sellado y con garantía de autenticidad.",
+   "is_best_seller": false,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 100,
+     "price": 229,
+     "sale_price": null,
+     "stock": 8
+    }
+   ]
+  },
+  {
+   "slug": "lattafa-khamrah-decant",
+   "name": "Khamrah",
+   "brand": "Lattafa",
+   "category": "decants-arabes",
+   "gender": "unisex",
+   "family": "Oriental especiado",
+   "notes": "Canela · Dátiles · Praliné",
+   "color": "#8a3b1e",
+   "description": "Decant de Khamrah de Lattafa, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 12,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 18,
+     "sale_price": 15,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "lattafa-asad-decant",
+   "name": "Asad",
+   "brand": "Lattafa",
+   "category": "decants-arabes",
+   "gender": "hombre",
+   "family": "Ámbar especiado",
+   "notes": "Pimienta negra · Tabaco · Vainilla",
+   "color": "#2a2a2a",
+   "description": "Decant de Asad de Lattafa, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 12,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 18,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "lattafa-yara-decant",
+   "name": "Yara",
+   "brand": "Lattafa",
+   "category": "decants-arabes",
+   "gender": "mujer",
+   "family": "Gourmand frutal",
+   "notes": "Orquídea · Fruta tropical · Vainilla",
+   "color": "#e3a6b8",
+   "description": "Decant de Yara de Lattafa, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": true,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 12,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 18,
+     "sale_price": 15,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "armaf-club-de-nuit-intense-man-decant",
+   "name": "Club de Nuit Intense Man",
+   "brand": "Armaf",
+   "category": "decants-arabes",
+   "gender": "hombre",
+   "family": "Chipre frutal",
+   "notes": "Piña · Abedul · Almizcle",
+   "color": "#111111",
+   "description": "Decant de Club de Nuit Intense Man de Armaf, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 12,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 18,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "afnan-9pm-decant",
+   "name": "9PM",
+   "brand": "Afnan",
+   "category": "decants-arabes",
+   "gender": "hombre",
+   "family": "Ámbar dulce",
+   "notes": "Manzana · Lavanda · Vainilla",
+   "color": "#3b2a5c",
+   "description": "Decant de 9PM de Afnan, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": false,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 12,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 18,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "rasasi-hawas-for-him-decant",
+   "name": "Hawas for Him",
+   "brand": "Rasasi",
+   "category": "decants-arabes",
+   "gender": "hombre",
+   "family": "Acuático frutal",
+   "notes": "Manzana · Ciruela · Ámbar gris",
+   "color": "#2f6f8f",
+   "description": "Decant de Hawas for Him de Rasasi, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": false,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 12,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 18,
+     "sale_price": 15,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "lattafa-badee-al-oud-sublime-decant",
+   "name": "Badee Al Oud Sublime",
+   "brand": "Lattafa",
+   "category": "decants-arabes",
+   "gender": "unisex",
+   "family": "Frutal oud",
+   "notes": "Lichi · Rosa · Oud",
+   "color": "#7c1d2e",
+   "description": "Decant de Badee Al Oud Sublime de Lattafa, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": false,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 12,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 18,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "al-haramain-amber-oud-gold-edition-decant",
+   "name": "Amber Oud Gold Edition",
+   "brand": "Al Haramain",
+   "category": "decants-arabes",
+   "gender": "unisex",
+   "family": "Ámbar dulce",
+   "notes": "Bergamota · Melón · Ámbar",
+   "color": "#c79a3b",
+   "description": "Decant de Amber Oud Gold Edition de Al Haramain, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": false,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 12,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 18,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "dior-sauvage-edt-decant",
+   "name": "Sauvage EDT",
+   "brand": "Dior",
+   "category": "decants-disenador",
+   "gender": "hombre",
+   "family": "Aromático fresco",
+   "notes": "Bergamota · Pimienta · Ambroxan",
+   "color": "#2b3f63",
+   "description": "Decant de Sauvage EDT de Dior, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 22,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 32,
+     "sale_price": 27,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 58,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "chanel-bleu-de-chanel-edp-decant",
+   "name": "Bleu de Chanel EDP",
+   "brand": "Chanel",
+   "category": "decants-disenador",
+   "gender": "hombre",
+   "family": "Amaderado aromático",
+   "notes": "Pomelo · Incienso · Sándalo",
+   "color": "#1d2436",
+   "description": "Decant de Bleu de Chanel EDP de Chanel, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 22,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 58,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "carolina-herrera-212-vip-black-decant",
+   "name": "212 VIP Black",
+   "brand": "Carolina Herrera",
+   "category": "decants-disenador",
+   "gender": "hombre",
+   "family": "Fougère dulce",
+   "notes": "Absenta · Lavanda · Vainilla negra",
+   "color": "#151515",
+   "description": "Decant de 212 VIP Black de Carolina Herrera, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": false,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 22,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 32,
+     "sale_price": 27,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 58,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "paco-rabanne-1-million-edt-decant",
+   "name": "1 Million EDT",
+   "brand": "Paco Rabanne",
+   "category": "decants-disenador",
+   "gender": "hombre",
+   "family": "Especiado cuero",
+   "notes": "Mandarina · Canela · Cuero",
+   "color": "#b8862f",
+   "description": "Decant de 1 Million EDT de Paco Rabanne, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": true,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 22,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 58,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "jean-paul-gaultier-le-male-elixir-decant",
+   "name": "Le Male Elixir",
+   "brand": "Jean Paul Gaultier",
+   "category": "decants-disenador",
+   "gender": "hombre",
+   "family": "Ámbar fougère",
+   "notes": "Lavanda · Miel · Haba tonka",
+   "color": "#a5711f",
+   "description": "Decant de Le Male Elixir de Jean Paul Gaultier, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": false,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 22,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 32,
+     "sale_price": 27,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 58,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "emporio-armani-stronger-with-you-intensely-decant",
+   "name": "Stronger With You Intensely",
+   "brand": "Emporio Armani",
+   "category": "decants-disenador",
+   "gender": "hombre",
+   "family": "Ámbar especiado",
+   "notes": "Pimienta rosa · Toffee · Vainilla",
+   "color": "#5a1f1b",
+   "description": "Decant de Stronger With You Intensely de Emporio Armani, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": false,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 22,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 58,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "yves-saint-laurent-libre-edp-decant",
+   "name": "Libre EDP",
+   "brand": "Yves Saint Laurent",
+   "category": "decants-disenador",
+   "gender": "mujer",
+   "family": "Floral lavanda",
+   "notes": "Mandarina · Lavanda · Vainilla",
+   "color": "#c9a24a",
+   "description": "Decant de Libre EDP de Yves Saint Laurent, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": true,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 22,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 58,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "lancome-la-vie-est-belle-edp-decant",
+   "name": "La Vie Est Belle EDP",
+   "brand": "Lancôme",
+   "category": "decants-disenador",
+   "gender": "mujer",
+   "family": "Floral gourmand",
+   "notes": "Pera · Iris · Praliné",
+   "color": "#d8a0a8",
+   "description": "Decant de La Vie Est Belle EDP de Lancôme, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": true,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 22,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 32,
+     "sale_price": 27,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 58,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "valentino-born-in-roma-donna-decant",
+   "name": "Born in Roma Donna",
+   "brand": "Valentino",
+   "category": "decants-disenador",
+   "gender": "mujer",
+   "family": "Floral amaderado",
+   "notes": "Grosella · Jazmín · Vainilla Bourbon",
+   "color": "#c46a7a",
+   "description": "Decant de Born in Roma Donna de Valentino, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": false,
+   "is_featured": false,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 22,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 58,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "slug": "carolina-herrera-good-girl-edp-decant",
+   "name": "Good Girl EDP",
+   "brand": "Carolina Herrera",
+   "category": "decants-disenador",
+   "gender": "mujer",
+   "family": "Floral oriental",
+   "notes": "Almendra · Tuberosa · Cacao",
+   "color": "#20203a",
+   "description": "Decant de Good Girl EDP de Carolina Herrera, extraído del frasco original y envasado en atomizador de vidrio sellado.",
+   "is_best_seller": false,
+   "is_featured": true,
+   "variants": [
+    {
+     "size_ml": 3,
+     "price": 22,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 5,
+     "price": 32,
+     "sale_price": null,
+     "stock": 40
+    },
+    {
+     "size_ml": 10,
+     "price": 58,
+     "sale_price": null,
+     "stock": 40
+    }
+   ]
+  }
+ ],
+ "combos": [
+  {
+   "slug": "combo-arabe-x3",
+   "name": "Trío Árabe",
+   "description": "Elige 3 decants árabes de 5 ml.",
+   "decant_count": 3,
+   "size_ml": 5,
+   "price": 45,
+   "regular_hint": 54,
+   "categories": [
+    "decants-arabes"
+   ],
+   "badge": "Ahorra S/ 9"
+  },
+  {
+   "slug": "combo-disenador-x3",
+   "name": "Trío Diseñador",
+   "description": "Elige 3 decants de diseñador de 5 ml.",
+   "decant_count": 3,
+   "size_ml": 5,
+   "price": 85,
+   "regular_hint": 96,
+   "categories": [
+    "decants-disenador"
+   ],
+   "badge": "Más vendido"
+  },
+  {
+   "slug": "combo-mixto-x4",
+   "name": "Combo Mixto x4",
+   "description": "Combina 4 decants de 5 ml, árabes o de diseñador.",
+   "decant_count": 4,
+   "size_ml": 5,
+   "price": 99,
+   "regular_hint": 128,
+   "categories": [
+    "decants-arabes",
+    "decants-disenador"
+   ],
+   "badge": "Ahorra hasta S/ 29"
+  },
+  {
+   "slug": "combo-coleccion-x5",
+   "name": "Colección x5 · 10 ml",
+   "description": "5 decants de 10 ml para armar tu armario de fragancias.",
+   "decant_count": 5,
+   "size_ml": 10,
+   "price": 219,
+   "regular_hint": 290,
+   "categories": [
+    "decants-arabes",
+    "decants-disenador"
+   ],
+   "badge": "Mejor precio por ml"
+  }
+ ],
+ "coupons": [
+  {
+   "code": "BIENVENIDA10",
+   "type": "percent",
+   "value": 10,
+   "min_subtotal": 0
+  },
+  {
+   "code": "DESENCIA20",
+   "type": "fixed",
+   "value": 20,
+   "min_subtotal": 200
+  }
+ ]
+}
