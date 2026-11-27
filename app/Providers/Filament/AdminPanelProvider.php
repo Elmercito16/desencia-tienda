@@ -45,7 +45,8 @@ class AdminPanelProvider extends PanelProvider
                 ."D'esencia · Panel</span>"
             ))
             ->brandLogoHeight('2.25rem')
-            ->favicon(asset('favicon-32.png').'?v=2')
+            // Dirección relativa: el panel se arma antes de saber si la visita llegó por https
+            ->favicon('/favicon-32.png?v=2')
             ->colors(['primary' => Color::Amber])
             // Campanita de avisos (pedidos nuevos); revisa cada 30 segundos
             ->databaseNotifications()
