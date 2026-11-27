@@ -20,7 +20,9 @@ class AdminAlerts
         try {
             $count = $order->items->sum('quantity');
             $pago = config("tienda.metodos_pago.{$order->payment_method}", $order->payment_method);
-            $url = OrderResource::getUrl('view', ['record' => $order], panel: 'admin');
+            // Dirección relativa (/admin/pedidos/4): el aviso se guarda en la base, que comparten tu PC y
+            // la web, así que no debe llevar el dominio de donde se creó (127.0.0.1 o onrender.com)
+            $url = OrderResource::getUrl('view', ['record' => $order], isAbsolute: false, panel: 'admin');
 
             static::send(Notification::make()
                 ->title("Nuevo pedido {$order->code}")
@@ -65,7 +67,7 @@ class AdminAlerts
                 ->iconColor('warning')
                 ->actions([
                     Action::make('ver')->label('Ver a quién avisar')->button()
-                        ->url(StockAlertResource::getUrl('index', panel: 'admin'))->markAsRead(),
+                        ->url(StockAlertResource::getUrl('index', isAbsolute: false, panel: 'admin'))->markAsRead(),
                 ]));
         } catch (\Throwable $e) {
             // Nunca debe impedir que se guarde el stock

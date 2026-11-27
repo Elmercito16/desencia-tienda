@@ -696,7 +696,7 @@ class TiendaApiTest extends TestCase
         $this->assertSame("Nuevo pedido {$code}", $aviso->data['title']);
         $this->assertStringContainsString('Rosa Quispe', $aviso->data['body']);
         $this->assertStringContainsString('2 productos · Yape · Cusco', $aviso->data['body']);
-        $this->assertStringContainsString('/admin/pedidos/', $aviso->data['actions'][0]['url']);
+        $this->assertStringStartsWith('/admin/pedidos/', $aviso->data['actions'][0]['url']); // sin dominio: sirve en tu PC y en la web
 
         $this->actingAs($admin)->get('/admin')->assertOk()->assertSee('database-notifications', false);
     }
