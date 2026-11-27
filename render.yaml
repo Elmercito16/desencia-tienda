@@ -65,10 +65,11 @@ services:
       - key: SUPABASE_S3_SECRET
         sync: false
 
-      # El plan gratis de Render bloquea el envío por Gmail (SMTP). Mientras tanto los correos
-      # se anotan en el registro y el reclamo igual queda guardado en el panel.
+      # El plan gratis de Render bloquea el envío por Gmail (SMTP): los correos salen por Brevo (https)
       - key: MAIL_MAILER
-        value: log
+        value: brevo
+      - key: BREVO_API_KEY
+        sync: false
       - key: MAIL_FROM_ADDRESS
         sync: false
       - key: MAIL_FROM_NAME

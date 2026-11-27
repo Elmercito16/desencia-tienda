@@ -1565,4 +1565,13 @@ class TiendaApiTest extends TestCase
         $product->forceFill(['image' => 'productos/a.jpg'])->saveQuietly();
         $this->assertStringContainsString('productos/a.jpg', $product->fresh()->imageUrl());
     }
+
+    public function test_correos_por_brevo(): void
+    {
+        // En Render gratis Gmail (SMTP) está bloqueado: MAIL_MAILER=brevo usa la API de Brevo por https
+        config(['services.brevo.key' => 'clave-de-prueba']);
+        $transport = Mail::mailer('brevo')->getSymfonyTransport();
+        $this->assertInstanceOf(\Symfony\Component\Mailer\Bridge\Brevo\Transport\BrevoApiTransport::class, $transport);
+        $this->assertStringContainsString('api.brevo.com', (string) $transport);
+    }
 }

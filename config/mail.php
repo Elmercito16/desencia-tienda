@@ -49,6 +49,12 @@ return [
             'local_domain' => env('MAIL_EHLO_DOMAIN', parse_url((string) env('APP_URL', 'http://localhost'), PHP_URL_HOST)),
         ],
 
+        // Brevo: envía por internet normal (https). Sirve en Render gratis, que bloquea Gmail (SMTP).
+        // Se activa con MAIL_MAILER=brevo y BREVO_API_KEY en las variables.
+        'brevo' => [
+            'transport' => 'brevo',
+        ],
+
         'ses' => [
             'transport' => 'ses',
         ],
