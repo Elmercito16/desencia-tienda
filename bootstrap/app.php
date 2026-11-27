@@ -17,6 +17,10 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->web(append: [HandleInertiaRequests::class]);
+
+        // En Render la conexión segura (https) la recibe su proxy y la pasa al servidor:
+        // se confía en él para que los enlaces, formularios y el panel usen https.
+        $middleware->trustProxies(at: '*');
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         // Las rutas /api siempre responden en JSON (también los errores de validación)

@@ -1,0 +1,84 @@
+# Render Blueprint: crea el servicio web de la tienda.
+# Los valores secretos (sync: false) los pide Render al crearlo; nunca van en este archivo.
+services:
+  - type: web
+    name: desencia-tienda
+    runtime: docker
+    plan: free
+    # Oregon = la misma zona que tu base de Supabase (us-west-2): consultas más rápidas
+    region: oregon
+    branch: main
+    healthCheckPath: /up
+    envVars:
+      - key: APP_NAME
+        value: "D'esencia"
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: APP_LOCALE
+        value: en
+      - key: APP_FALLBACK_LOCALE
+        value: en
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: LOG_LEVEL
+        value: warning
+
+      - key: DB_CONNECTION
+        value: pgsql
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "5432"
+      - key: DB_DATABASE
+        value: postgres
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+
+      - key: SESSION_DRIVER
+        value: file
+      - key: CACHE_STORE
+        value: file
+      - key: QUEUE_CONNECTION
+        value: database
+      - key: FILESYSTEM_DISK
+        value: local
+
+      # Fotos y videos en Supabase Storage
+      - key: IMAGES_DISK
+        value: supabase
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_BUCKET
+        value: tienda
+      - key: SUPABASE_S3_REGION
+        value: us-west-2
+      - key: SUPABASE_S3_KEY
+        sync: false
+      - key: SUPABASE_S3_SECRET
+        sync: false
+
+      # El plan gratis de Render bloquea el envío por Gmail (SMTP). Mientras tanto los correos
+      # se anotan en el registro y el reclamo igual queda guardado en el panel.
+      - key: MAIL_MAILER
+        value: log
+      - key: MAIL_FROM_ADDRESS
+        sync: false
+      - key: MAIL_FROM_NAME
+        value: "D'esencia"
+
+      - key: TIENDA_WHATSAPP
+        value: "51915183103"
+      - key: ENVIO_GRATIS_DESDE
+        value: "150"
+      - key: ENVIO_PROVINCIA
+        value: "15"
+      - key: STOCK_BAJO
+        value: "5"
