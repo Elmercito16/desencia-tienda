@@ -48,6 +48,24 @@ return [
             'report' => false,
         ],
 
+        // Supabase Storage (plan gratis: 1 GB). Se usa cuando IMAGES_DISK=supabase en el .env.
+        // Las llaves salen de Supabase → Storage → S3 Configuration → Access keys.
+        'supabase' => [
+            'driver' => 's3',
+            'key' => env('SUPABASE_S3_KEY'),
+            'secret' => env('SUPABASE_S3_SECRET'),
+            'region' => env('SUPABASE_S3_REGION', 'us-west-2'),
+            'bucket' => env('SUPABASE_BUCKET', 'tienda'),
+            'endpoint' => env('SUPABASE_URL') ? rtrim(env('SUPABASE_URL'), '/').'/storage/v1/s3' : null,
+            // Cubeta pública: cada foto tiene una dirección fija, sin firmas que caduquen
+            'url' => env('SUPABASE_URL') ? rtrim(env('SUPABASE_URL'), '/').'/storage/v1/object/public/'.env('SUPABASE_BUCKET', 'tienda') : null,
+            'use_path_style_endpoint' => true,
+            // Supabase no maneja permisos por archivo (los da la cubeta), así que no se leen ni se copian
+            'retain_visibility' => false,
+            'throw' => true,
+            'report' => true,
+        ],
+
         's3' => [
             'driver' => 's3',
             'key' => env('AWS_ACCESS_KEY_ID'),

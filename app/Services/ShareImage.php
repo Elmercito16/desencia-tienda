@@ -3,6 +3,7 @@
 namespace App\Services;
 
 use App\Models\Product;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Storage;
 
@@ -34,7 +35,10 @@ class ShareImage
             ])), 0, 10);
             $path = "compartir/{$product->id}-{$fingerprint}.jpg";
 
-            if (! $disk->exists($path)) {
+            // Se recuerda que ya existe: así ver un producto no consulta el disco cada vez
+            // (con Supabase Storage cada consulta es un viaje por internet)
+            $known = 'compartir:'.Product::imageDisk().':'.$path;
+            if (! Cache::has($known) && ! $disk->exists($path)) {
                 foreach ($disk->files('compartir') as $old) {
                     if (str_starts_with(basename($old), $product->id.'-')) {
                         $disk->delete($old);
@@ -43,6 +47,7 @@ class ShareImage
                 $source = $photo && $disk->exists($photo) ? $disk->get($photo) : null;
                 $disk->put($path, self::render($product, $source));
             }
+            Cache::forever($known, true);
 
             return url($disk->url($path));
         } catch (\Throwable $e) {

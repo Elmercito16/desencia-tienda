@@ -4,6 +4,8 @@
 return [
     'nombre' => env('TIENDA_NOMBRE', "D'esencia"),
     'moneda' => 'PEN',
+    // Dónde se guardan fotos y videos: 'public' (el servidor, storage/app/public) o 'supabase' (Supabase Storage)
+    'disco_fotos' => env('IMAGES_DISK', 'public'),
     // Por debajo de esta cantidad el panel avisa "stock bajo"
     'stock_bajo' => (int) env('STOCK_BAJO', 5),
     // Con esta cantidad o menos, la tienda muestra "¡Quedan solo N!" al cliente

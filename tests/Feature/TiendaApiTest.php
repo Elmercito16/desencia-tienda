@@ -1533,4 +1533,36 @@ class TiendaApiTest extends TestCase
         $this->get('/checkout')->assertOk()->assertInertia(fn (Assert $page) => $page->component('Checkout'));
         $this->get('/producto/no-existe')->assertNotFound()->assertInertia(fn (Assert $page) => $page->component('NotFound'));
     }
+
+    public function test_fotos_en_supabase_storage(): void
+    {
+        Storage::fake('public');
+        Storage::fake('supabase');
+        Storage::disk('public')->put('productos/a.jpg', 'foto-a');
+        Storage::disk('public')->put('videos/prep.mp4', 'video');
+        Storage::disk('public')->put('livewire-tmp/basura.jpg', 'x');
+
+        // --probar no sube nada
+        $this->artisan('tienda:fotos-a-supabase', ['--probar' => true])->assertSuccessful();
+        $this->assertFalse(Storage::disk('supabase')->exists('productos/a.jpg'));
+
+        // Copia con las mismas rutas, sin los temporales, y no borra el original
+        $this->artisan('tienda:fotos-a-supabase')->assertSuccessful();
+        $this->assertSame('foto-a', Storage::disk('supabase')->get('productos/a.jpg'));
+        $this->assertTrue(Storage::disk('supabase')->exists('videos/prep.mp4'));
+        $this->assertFalse(Storage::disk('supabase')->exists('livewire-tmp/basura.jpg'));
+        $this->assertTrue(Storage::disk('public')->exists('productos/a.jpg'));
+
+        // Una segunda vez salta las que ya están
+        Storage::disk('supabase')->put('productos/a.jpg', 'ya-estaba');
+        $this->artisan('tienda:fotos-a-supabase')->assertSuccessful();
+        $this->assertSame('ya-estaba', Storage::disk('supabase')->get('productos/a.jpg'));
+
+        // Con IMAGES_DISK=supabase toda la tienda usa ese disco
+        config(['tienda.disco_fotos' => 'supabase']);
+        $this->assertSame('supabase', Product::imageDisk());
+        $product = Product::whereHas('variants')->first();
+        $product->forceFill(['image' => 'productos/a.jpg'])->saveQuietly();
+        $this->assertStringContainsString('productos/a.jpg', $product->fresh()->imageUrl());
+    }
 }

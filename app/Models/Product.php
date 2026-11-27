@@ -93,10 +93,14 @@ class Product extends Model
             ->all());
     }
 
-    /** Las fotos se guardan en el servidor: storage/app/public (se ven en /storage/...) */
+    /**
+     * Disco de fotos y videos de toda la tienda (config tienda.disco_fotos, IMAGES_DISK en el .env):
+     * 'public' = el servidor (storage/app/public, se ven en /storage/...), 'supabase' = Supabase Storage.
+     * En la base solo se guarda la ruta relativa (productos/abc.jpg), así que cambiar de disco no toca los datos.
+     */
     public static function imageDisk(): string
     {
-        return 'public';
+        return config('tienda.disco_fotos', 'public');
     }
 
     /**
